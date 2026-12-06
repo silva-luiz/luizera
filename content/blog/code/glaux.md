@@ -5,7 +5,7 @@ draft: false
 author: "Luizera do taticão"
 categories: ["Code"]
 tags: ["code", "python", "ia", "tradutor", "legendas"]
-thumbnail: "/image/posts/glaux-produto.png"
+thumbnail: "/image/posts/glaux-capa.png"
 headline: true
 ---
 
