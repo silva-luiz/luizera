@@ -53,7 +53,7 @@ Mas no geral, se você quer aprender mais sobre investimentos, entender o que es
 
 **[Curso AUVP](https://form.auvp.com.br/to/DSo4JgH8?indicacao=bHVpei5oZ3NpbHZhQGhvdG1haWwuY29t)**
 
-E só pra constar, isso não é nenhuma propaganda não euaheuaheuaueah é só um feedback que estou tendo do curso até o ponto em que cheguei.
+E só pra constar: esse é o meu link de indicação, então posso ganhar uns pontos no sistema da AUVP se você se inscrever por ele. Mas ninguém me pagou pra escrever isso aqui não euaheuaheuaueah é só um feedback que estou tendo do curso até o ponto em que cheguei.
 
 
 
